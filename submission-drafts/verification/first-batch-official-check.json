@@ -1,0 +1,35 @@
+{
+  "checked_files": [
+    {
+      "file": "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean",
+      "sha256": "659ef3f48f9f7322bd6a9031a4c86351617379748c89a2f3107e14388d13d89f",
+      "bytes": 5194,
+      "local_verdict": "accepted",
+      "official_verifier": "tools/check.sh",
+      "target": "OMA.R_TwinPrimes_twin_primes_R2.H2",
+      "prerequisite": "reductions/TwinPrimes.twin_primes.R2.lean",
+      "seconds": 213.479
+    },
+    {
+      "file": "proofs/TwinPrimes.twin_primes.R2.H2.R1.H2.lean",
+      "sha256": "53b6cf45a72ee9788848cabf6679b37848d7649a70c392d3144c85032d952ce4",
+      "bytes": 7173,
+      "local_verdict": "accepted",
+      "official_verifier": "tools/check.sh",
+      "target": "OMA.R_TwinPrimes_twin_primes_R2_H2_R1.H2",
+      "prerequisite": "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean",
+      "seconds": 96.329
+    }
+  ],
+  "checked_base": "e63a0528dc5cf535a4c863b19631fa7d6007706b",
+  "rechecked_upstream": "758745870260c8ad771ed6e84ecd581d6f545290",
+  "rechecked_utc": "2026-12-03T14:08:49.576411+00:00",
+  "same_inputs": true,
+  "candidate_paths_previously_absent": [
+    "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean",
+    "proofs/TwinPrimes.twin_primes.R2.H2.R1.H2.lean"
+  ],
+  "protocol": "https://lefttosolve.com/join.txt",
+  "batch_referee": "https://github.com/lefttosolve2/open-math-agents/blob/758745870260c8ad771ed6e84ecd581d6f545290/tools/batch_pr.sh",
+  "mode": "local execution; a public upstream PR and an upstream checker verdict are separate events"
+}
