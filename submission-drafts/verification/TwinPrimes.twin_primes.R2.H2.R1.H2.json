@@ -1,0 +1,13 @@
+{
+  "sha256": "53b6cf45a72ee9788848cabf6679b37848d7649a70c392d3144c85032d952ce4",
+  "bytes": 7173,
+  "compile": 0,
+  "kernel": 0,
+  "lint": true,
+  "prerequisite": "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

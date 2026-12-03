@@ -1,0 +1,8 @@
+{
+  "sha256": "d662d48386090f2d490c0f60d6748ce4e9e72503970b04c2f8f659d7381928d8",
+  "bytes": 6964,
+  "compile": 0,
+  "kernel": 0,
+  "lint": true,
+  "prerequisite": "reductions/TwinPrimes.twin_primes.R2.H2.R1.H1.R1.lean"
+}
