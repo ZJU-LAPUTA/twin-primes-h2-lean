@@ -23,7 +23,7 @@
   ],
   "checked_base": "e63a0528dc5cf535a4c863b19631fa7d6007706b",
   "rechecked_upstream": "758745870260c8ad771ed6e84ecd581d6f545290",
-  "rechecked_utc": "2026-12-03T14:08:49.576411+00:00",
+  "rechecked_utc": "2026-12-03T06:08:49.576411-08:00",
   "same_inputs": true,
   "candidate_paths_previously_absent": [
     "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean",
