@@ -1,0 +1,9 @@
+/var/tmp/codex-h2-01a23bca/H2SplitBFIOddCells.lean:90:43: warning: This simp argument is unused:
+  Complex.ofReal_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_pos hl, if_pos (he.mp hl), mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TwinH2.Linnik.bfiOddCell_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.rotated_cell_eq_odd_box' depends on axioms: [propext, Classical.choice, Quot.sound]

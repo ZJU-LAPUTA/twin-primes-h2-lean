@@ -1,0 +1,17 @@
+{
+  "module": "H2ExactStatementAudit",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-03/codex-threads-01a23561-02f0-74a1-a604/work/H2ExactStatementAudit.lean",
+  "source_sha256": "03a3a45b8fc9b57efcf5805d037e2478c76b5475fdee64d5959c29e6a45e283d",
+  "compile_exit": 0,
+  "compile_seconds": 11.13,
+  "axioms": {
+    "H2ExactStatementAudit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 23.36,
+  "olean_sha256": "80d5421af7a0b07d3980cdc9b74eee82dc1f076f7fb8256bf300568c47a98636"
+}

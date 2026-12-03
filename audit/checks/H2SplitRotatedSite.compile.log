@@ -1,0 +1,1 @@
+'TwinH2.Linnik.h2_of_rotated_finite_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

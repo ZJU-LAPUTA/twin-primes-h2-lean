@@ -1,0 +1,37 @@
+{
+  "module": "H2BFISection80541",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/distribution/H2BFISection80541.lean",
+  "source_sha256": "0525498b41aa9f9260d915f5104ab3fa7f8c255e9f00e1dcdd09bc61ce37690d",
+  "compile_exit": 0,
+  "compile_seconds": 149.62,
+  "axioms": {
+    "TwinH2.BFISection8.energy_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.BFISection8.energy_0541_rectangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.BFISection8.energy_0541_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.BFISection8.normalized_0541_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.BFISection8.normalized_sup_0541": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 60.08,
+  "olean_sha256": "ae536ab994dffff6d51639f3273400c72e067a4b1e5880c7c3ddd82a9ac19f9c"
+}

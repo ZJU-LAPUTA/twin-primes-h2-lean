@@ -1,0 +1,2 @@
+'TwinH2.Linnik.rotated_cell_real_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.rotated_off_truncation_log' depends on axioms: [propext, Classical.choice, Quot.sound]

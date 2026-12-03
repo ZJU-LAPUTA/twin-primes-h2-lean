@@ -1,0 +1,7 @@
+--- upstream/AnalyticNumberTheory/PrimeDistribution/ChebyshevTheta.lean
++++ src/AnalyticNumberTheory/PrimeDistribution/ChebyshevTheta.lean
+@@ -1,3 +1,4 @@
++import H2QPNTSqrtLog
+ import AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem
+ 
+ /-!

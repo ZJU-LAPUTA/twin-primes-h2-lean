@@ -1,0 +1,4 @@
+/var/tmp/codex-h2-01a23bca/H2ExactStatementAudit.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'H2ExactStatementAudit' depends on axioms: [propext, Classical.choice, Quot.sound]

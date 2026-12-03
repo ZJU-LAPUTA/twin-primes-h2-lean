@@ -1,0 +1,32 @@
+{
+  "module": "H2SplitDistributionBFIPhysicalRows",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-distribution/H2SplitDistributionBFIPhysicalRows.lean",
+  "source_sha256": "8d9f982ac0488ac9c0af70eb3a326dd8d38ba4bef70830873ab6341b09d6e1cf",
+  "compile_exit": 0,
+  "compile_seconds": 69.16,
+  "axioms": {
+    "TwinH2.Linnik.crtNonzeroTruncation_eq_signed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.bfiCellSum_fixed_gcd_to_physical_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.bfiCellSum_truncation_to_physical_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.bfiCellSum_truncation_all_gcd_physical_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 81.77,
+  "olean_sha256": "931f070ce8e11faec467900379303048f15656acbfe8109aa013b859ec8edfe6"
+}

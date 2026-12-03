@@ -1,0 +1,17 @@
+{
+  "module": "H2SplitRotatedOffDiagonal",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-angular/H2SplitRotatedOffDiagonal.lean",
+  "source_sha256": "bbe5e4d024cbf17517aed67139c3cdd487a424480219d528bf6443a5a1ad2cb5",
+  "compile_exit": 0,
+  "compile_seconds": 48.15,
+  "axioms": {
+    "TwinH2.Linnik.rotated_finite_off_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 29.99,
+  "olean_sha256": "044653d655994b9efbaf17dbbcd239f6de8c3aae74894a37d3a9615c4aaa912a"
+}

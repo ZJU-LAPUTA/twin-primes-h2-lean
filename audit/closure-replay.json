@@ -1,0 +1,11 @@
+{
+  "exit": 0,
+  "seconds": 295.57,
+  "module_count": 1409,
+  "selected_declarations": 8664,
+  "baseline_direct_modules": [
+    "Mathlib",
+    "OMAReductions.R_TwinPrimes_twin_primes_R2"
+  ],
+  "solution_olean_sha256": "3cc16416983b4e3529547a3e15d26371cfca72ade08e7e382f361c836a17eb98"
+}

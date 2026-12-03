@@ -1,0 +1,22 @@
+{
+  "module": "H2SplitMassRotatedTruncToSite",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-mass/H2SplitMassRotatedTruncToSite.lean",
+  "source_sha256": "97dba851cc18a34ee08e7a0b373d5d53c626d24dd1d3c396be2ad33c7c05fdab",
+  "compile_exit": 0,
+  "compile_seconds": 44.17,
+  "axioms": {
+    "TwinH2.Linnik.rotated_cell_real_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.rotated_off_truncation_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 28.11,
+  "olean_sha256": "7a5f3ac0fc35e78082558b3eb4fded878b8315ab75549a19d355706b38fa6282"
+}

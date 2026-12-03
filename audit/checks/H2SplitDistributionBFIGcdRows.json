@@ -1,0 +1,42 @@
+{
+  "module": "H2SplitDistributionBFIGcdRows",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-distribution/H2SplitDistributionBFIGcdRows.lean",
+  "source_sha256": "96abef82ba55e9b0e1eaf47229a4c97963b6d1765d33af103d2392abefc95274",
+  "compile_exit": 0,
+  "compile_seconds": 70.72,
+  "axioms": {
+    "TwinH2.Linnik.mem_reducedGcdAxis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.reducedGcdAxis_subset_Icc_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.physical_shift_rows_k_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.sum_gcd_fiber_to_axes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.bfiCellSum_gcd_shift_reindex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.bfiCellSum_signed_crt_shift_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 39.47,
+  "olean_sha256": "2f6a4c96ceae63159f8b46fb96aae9577ca662d97505a1016c11165bae034c0d"
+}

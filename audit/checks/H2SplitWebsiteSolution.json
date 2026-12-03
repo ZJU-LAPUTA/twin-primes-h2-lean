@@ -1,0 +1,17 @@
+{
+  "module": "H2SplitWebsiteSolution",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-angular/H2SplitWebsiteSolution.lean",
+  "source_sha256": "fcfe31d30b791dc5de66fb71e37e0687df8f023f88c44cb722746024531a8371",
+  "compile_exit": 0,
+  "compile_seconds": 50.94,
+  "axioms": {
+    "OMA.solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 29.26,
+  "olean_sha256": "3cc16416983b4e3529547a3e15d26371cfca72ade08e7e382f361c836a17eb98"
+}

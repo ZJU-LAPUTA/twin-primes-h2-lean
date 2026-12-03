@@ -1,0 +1,5 @@
+'TwinH2.BFISection8.energy_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.BFISection8.energy_0541_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.BFISection8.energy_0541_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.BFISection8.normalized_0541_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.BFISection8.normalized_sup_0541' depends on axioms: [propext, Classical.choice, Quot.sound]

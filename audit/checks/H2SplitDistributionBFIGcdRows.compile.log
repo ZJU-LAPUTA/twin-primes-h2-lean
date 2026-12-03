@@ -1,0 +1,6 @@
+'TwinH2.Linnik.mem_reducedGcdAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.reducedGcdAxis_subset_Icc_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.physical_shift_rows_k_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.sum_gcd_fiber_to_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.bfiCellSum_gcd_shift_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.bfiCellSum_signed_crt_shift_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

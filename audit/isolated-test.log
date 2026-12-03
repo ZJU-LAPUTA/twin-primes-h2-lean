@@ -1,0 +1,7 @@
+Validated 1506 source files and all declared imports.
+built OMAReductions.R_TwinPrimes_twin_primes_R2
+built H2SplitWebsiteSolution
+built H2ExactStatementAudit
+OMA.solution : OMA.R_TwinPrimes_twin_primes_R2.H2
+Axioms: Classical.choice, Quot.sound, propext
+Kernel replay passed: H2ExactStatementAudit

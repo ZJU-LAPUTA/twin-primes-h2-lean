@@ -1,0 +1,8 @@
+--- upstream/PrimeNumberTheoremAnd/Consequences.lean
++++ src/PrimeNumberTheoremAnd/Consequences.lean
+@@ -1,4 +1,5 @@
+ import Mathlib.NumberTheory.Harmonic.Bounds
++import H2QPNTSqrtLog
+ import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Basic
+ import PrimeNumberTheoremAnd.Wiener
+ 

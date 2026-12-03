@@ -1,0 +1,22 @@
+{
+  "module": "H2SplitBFIOddCells",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-angular/H2SplitBFIOddCells.lean",
+  "source_sha256": "2305530d9a1b03fe8cfe547610d821f12e62a2dad20bdb946ff2d6f88e2d9ee3",
+  "compile_exit": 0,
+  "compile_seconds": 67.03,
+  "axioms": {
+    "TwinH2.Linnik.bfiOddCell_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.rotated_cell_eq_odd_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 43.3,
+  "olean_sha256": "5e7c9bb60a63d74c4eeef13b16b992e0462d7da497140256f9c86efad25d3c28"
+}

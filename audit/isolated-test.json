@@ -1,0 +1,26 @@
+{
+  "exit": 0,
+  "seconds": 434.48,
+  "source_recompiled": [
+    "H2ExactStatementAudit",
+    "H2SplitWebsiteSolution",
+    "OMAReductions.R_TwinPrimes_twin_primes_R2"
+  ],
+  "cached_modules_sha256_verified": 1503,
+  "lean_path": "isolated case-sensitive proof library, baseline-only Formal Conjectures, pinned Mathlib and its packages",
+  "archive_file_digests": "passed",
+  "source_manifest_sha256": "d2a6714b0270667a5726ea92ebd02e770c1ce3e0810d59001c4d585a41645fc1",
+  "object_graph_sha256": "1e79e6cda472aa8c3686d555704a4eaefee2d610670665a18ca7fdaa16d0411d",
+  "rebuild_script_sha256": "6fa3e13cb483929802bd43cb2ff18581c52e1cbc1c5643555faa1bf42f0a2ca6",
+  "rebuilt_outputs": {
+    "H2ExactStatementAudit": {
+      "H2ExactStatementAudit.olean": "71c890a53cc876b2f7f9e5bc3aa892a9d5e2a54ad860f79335df1cba86aa6618"
+    },
+    "H2SplitWebsiteSolution": {
+      "H2SplitWebsiteSolution.olean": "3cc16416983b4e3529547a3e15d26371cfca72ade08e7e382f361c836a17eb98"
+    },
+    "OMAReductions.R_TwinPrimes_twin_primes_R2": {
+      "OMAReductions/R_TwinPrimes_twin_primes_R2.olean": "260f000cda867e2808210c3e6b6db6c8ce046716b63a78243b87ef40d59433bd"
+    }
+  }
+}

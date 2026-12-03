@@ -1,0 +1,22 @@
+{
+  "module": "H2BFIPhysicalOuterIntegral",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/distribution/H2BFIPhysicalOuterIntegral.lean",
+  "source_sha256": "c5580f5d854671cc2bfc674315aa28c57df01df6c3cf869551a2e4ccc87a554f",
+  "compile_exit": 0,
+  "compile_seconds": 39.86,
+  "axioms": {
+    "TwinH2.Linnik.bfiColumnAlpha_norm_le_of_dyadic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TwinH2.Linnik.rotated_signed_rows_common_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 36.7,
+  "olean_sha256": "16e5dfa1f2e23237f68f32757f7cc39d5779566670921b0c22f78708621694f6"
+}

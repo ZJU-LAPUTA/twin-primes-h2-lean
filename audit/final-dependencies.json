@@ -1,0 +1,52 @@
+{
+  "target": "OMA.solution",
+  "official_parent": "OMAReductions.R_TwinPrimes_twin_primes_R2",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "root_olean_sha256": "3cc16416983b4e3529547a3e15d26371cfca72ade08e7e382f361c836a17eb98",
+  "parent_olean_sha256": "260f000cda867e2808210c3e6b6db6c8ce046716b63a78243b87ef40d59433bd",
+  "outside_baseline_modules": 1408,
+  "outside_baseline_kernel_declarations": 8663,
+  "distinct_direct_references_to_baseline": 7919,
+  "generated_declarations_sourced_in_baseline": 1,
+  "missing_source_modules": 0,
+  "missing_source_ranges": 0,
+  "selected_utf8_source_span_bytes": 5869314,
+  "selected_code_bytes_after_comment_and_whitespace_removal": 4104254,
+  "site_step_limit_bytes": 524288,
+  "counting_method": [
+    "The baseline is the transitive module import closure of the exact official parent and Mathlib.",
+    "Walk the checked Lean constants reachable from OMA.solution, following their types and values, the structure references of projections, and constructor/recursor dependencies. Stop at an imported baseline constant.",
+    "Use the defining declaration range for generated private helpers and equations. A generated constant can reside in a different object module from its source owner. Exclude the one generated constant sourced in the baseline.",
+    "Within each pinned source file, take the union of its selected Unicode source ranges and count the corresponding UTF-8 bytes once. For the 4104254-byte measure strip nested block comments, line comments and whitespace outside strings. The number counts existing selected source spans, not the bytes of a fully generated submission."
+  ],
+  "interpretation": "These numbers measure the present proof and existing source bodies. They are not a mathematical lower bound on the length of a different Lean proof.",
+  "code_bytes_by_source": {
+    "goldbach-lean": 1683847,
+    "H2 research": 517109,
+    "BV release dependency": 1878912,
+    "goldbach-lean (H2 compatibility import)": 7973,
+    "goldbach-lean (H2 compatibility patch)": 16413
+  },
+  "three_largest_direct_classical_boundaries": [
+    {
+      "theorem": "BombieriVinogradov.bombieriVinogradov",
+      "local_declarations_separable_individually": 2467,
+      "selected_source_span_bytes_separable_individually": 2165120
+    },
+    {
+      "theorem": "MathlibNt.SieveTheory.LiLiuPrereqWF.exists_external_sieve_common_family",
+      "local_declarations_separable_individually": 2829,
+      "selected_source_span_bytes_separable_individually": 1929428
+    },
+    {
+      "theorem": "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvry.reciprocalInterval_fouvry",
+      "local_declarations_separable_individually": 495,
+      "selected_source_span_bytes_separable_individually": 201948
+    }
+  ],
+  "input_manifest_digests": {
+    "H2WebsiteVerified.closure.json": "4701293f05f7f0642f5fd47e77c4c99a49807e2de2f488b8e2f019c270deab4b",
+    "H2WebsiteVerified.closure.spans.json": "f869c7c2b90f79b73e24fee905c99cd06d147465e9d65d5d4baa7b442cfd0414",
+    "H2WebsiteVerified.closure.cuts.json": "2d04ea9de981b8588fc898a5ebe3d4e28a4f35148c77a39caceed94895b38d70"
+  }
+}

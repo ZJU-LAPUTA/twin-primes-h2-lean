@@ -1,0 +1,17 @@
+{
+  "module": "H2SplitBFIPhysicalRows",
+  "source": "/mnt/c/Users/1/Documents/Codex/2026-12-01/https-lefttosolve-com-https-lefttosolve-com/work/h2-breakthrough-20261202/split-angular/H2SplitBFIPhysicalRows.lean",
+  "source_sha256": "86cdb049e74d2ab799e9b81425ac68c030f4018b0a6369ab9b718679aa57b5ec",
+  "compile_exit": 0,
+  "compile_seconds": 42.95,
+  "axioms": {
+    "TwinH2.Linnik.physical_signed_rows_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_seconds": 88.65,
+  "olean_sha256": "310496ddbbb92da00fb5ffd7db6f79f343a10d7b75fac875615a630b48e9b1e8"
+}

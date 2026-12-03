@@ -1,0 +1,4 @@
+'TwinH2.Linnik.crtNonzeroTruncation_eq_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.bfiCellSum_fixed_gcd_to_physical_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.bfiCellSum_truncation_to_physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinH2.Linnik.bfiCellSum_truncation_all_gcd_physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

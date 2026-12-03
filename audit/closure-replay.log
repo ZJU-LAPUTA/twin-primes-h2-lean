@@ -1,0 +1,2 @@
+Official baseline imported; replaying all 8664 selected declarations from 1409 modules. No new axioms, unsafe or partial declarations.
+Kernel replay passed with both final theorems present; 1561 mapped object parts.
