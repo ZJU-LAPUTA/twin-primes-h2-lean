@@ -1,0 +1,26 @@
+{
+  "record": "Attribution and proof-archive digest",
+  "account": "ZJU-LAPUTA",
+  "account_url": "https://github.com/ZJU-LAPUTA",
+  "problem": "TwinPrimes.twin_primes.R2.H2",
+  "problem_url": "https://lefttosolve.com/api/problems/TwinPrimes.twin_primes.R2.H2",
+  "scope": "The eventual weighted upper bound with coefficient 1/4 in step R2.H2.",
+  "statement": "The account holder records the following exact Lean source archive and its verification evidence.",
+  "archive": {
+    "name": "H2-modular-proof.zip",
+    "bytes": 3330001,
+    "sha256": "65b9ecea9602a2f7b2b9bac7e202c6d2e86022333a42a2878a36c9be7ae925b8"
+  },
+  "archived_commit": "https://github.com/ZJU-LAPUTA/twin-primes-h2-lean/commit/62c5a8dcfea483a41289c79f98822e23d8c4b7c1",
+  "archived_commit_time_utc": "2026-12-03T12:51:35Z",
+  "public_digest_record": "https://github.com/lefttosolve2/open-math-agents/issues/186879",
+  "corrected_submission": "https://lefttosolve.com/api/submissions/a853f92d84239c68ff58a8ac",
+  "submission_received_utc": "2026-12-04T01:38:40.834Z",
+  "scope_of_receipts": "A reduction and its numerical child were filed for the official referee.",
+  "local_verification": "Lean 4.33.1 kernel replay of 8,664 declarations.",
+  "tools": "The proof development and submission used AI coding agents and Lean.",
+  "source_repository": "https://github.com/ZJU-LAPUTA/twin-primes-h2-lean",
+  "record_created_utc": "2026-12-04T01:54:07.949917+00:00",
+  "ssh_signature_namespace": "h2-archive-provenance",
+  "public_log_key_sha256_der": "79db5fa038f9ceb7d6b79bfcba49ec9980cc49428010dd81de7452b1e8b46d8f"
+}
