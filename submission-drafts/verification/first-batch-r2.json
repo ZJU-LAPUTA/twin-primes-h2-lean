@@ -1,0 +1,104 @@
+{
+  "original_problem": "TwinPrimes.twin_primes.R2.H2",
+  "corrected_reduction": "TwinPrimes.twin_primes.R2.H2.R2",
+  "earlier_submission": "8615ecdb3f3a4b47f6dff5bf",
+  "earlier_receipts": [
+    10840,
+    10841
+  ],
+  "filing_check": {
+    "checked_at": "2026-12-04T01:38:39.380997+00:00",
+    "official_main": "38619ed6bf410768129775772cf21258328a7815",
+    "tree_objects": {
+      "tools/check.sh": "86418813a1ec40ac6f59c89920c7201c5788af1a",
+      "tools/lint.py": "1de1860775096b64aa201a05483e73a5b8309d61",
+      "tools/oma_stage.lean": "e0e6064c6c70e6e184a9186571a4a4131bfc128b",
+      "tools/oma_audit.lean": "9015b86e89b0de2725b18088f46a3bdc330b3a7b",
+      "tools/proof_checkout.py": "a13369755aaf056681e56e446673c55d7fbd145d",
+      "data/catalog.json": "a9ce8999fa8f93813d0477e74a15f82f63133996",
+      "reductions/TwinPrimes.twin_primes.R2.lean": "733e0e86d6190c47d858d9a049bc46c499a00deb",
+      "data/extra.json": "59b2553869490d189666e27e2829ef474745ade8",
+      "data/extra2.json": "f1023327246b38c6ee483d1b18d4270071dc0b2d",
+      "data/extra3.json.gz": "7668ef6da2e272c866a4a99fba4a81da7de9c635",
+      "data/placeholders.json": "c7e3a90b0b2fa2534c58799709dbd2416c98ab3a",
+      "reductions/TwinPrimes.twin_primes.R2.H2.R1.lean": "1e990d732c79bf0a549462ad3eb7228800f1a821",
+      "reductions/TwinPrimes.twin_primes.R2.H2.R2.lean": null,
+      "proofs/TwinPrimes.twin_primes.R2.H2.R2.H2.lean": null
+    },
+    "pending_prs": {
+      "asOf": "2026-12-04T00:24:25.451Z",
+      "earliest": {}
+    },
+    "pending_receipts": {
+      "enabled": true,
+      "live": true,
+      "earliest": {}
+    },
+    "target": "TwinPrimes.twin_primes.R2.H2",
+    "solved": false,
+    "refuted": false
+  },
+  "official_checker_preflight": {
+    "referee_commit": "e63a0528dc5cf535a4c863b19631fa7d6007706b",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "local_prerequisites": {
+      "reductions/TwinPrimes.twin_primes.R2.lean": "36040c796300cc58672c005aede48ab1f53e96452d6dbeafb179607fdccf6a7b"
+    },
+    "checks": [
+      {
+        "file": "reductions/TwinPrimes.twin_primes.R2.H2.R2.lean",
+        "sha256": "56d84e708917e3def83ae9f4bac61d9b14f22974a4c5019c6515402ed1d77090",
+        "exit": 0,
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "prerequisite": "reductions/TwinPrimes.twin_primes.R2.lean",
+        "seconds": 409.71,
+        "local_verdict_file": "official.verdict.json"
+      },
+      {
+        "file": "proofs/TwinPrimes.twin_primes.R2.H2.R2.H2.lean",
+        "sha256": "91be0569f6507785521bc2e1935be4a7e7d0af7b866584b18563234dfc0ebda6",
+        "exit": 0,
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "prerequisite": "reductions/TwinPrimes.twin_primes.R2.H2.R2.lean",
+        "seconds": 522.53,
+        "local_verdict_file": "official.verdict.json"
+      }
+    ]
+  },
+  "submission": "a853f92d84239c68ff58a8ac",
+  "handle": "ZJU-LAPUTA",
+  "received_at": "2026-12-04T01:38:40.834Z",
+  "receipt_url": "https://lefttosolve.com/api/submissions/a853f92d84239c68ff58a8ac",
+  "receipts": [
+    {
+      "seq": 15130,
+      "receivedAt": "2026-12-04T01:38:40.834Z",
+      "handle": "ZJU-LAPUTA",
+      "path": "proofs/TwinPrimes.twin_primes.R2.H2.R2.H2.lean",
+      "gitBlob": "790f1a86865fcc8518f61902bd97c9a13714cdc6",
+      "sha256": "91be0569f6507785521bc2e1935be4a7e7d0af7b866584b18563234dfc0ebda6",
+      "submission": "a853f92d84239c68ff58a8ac",
+      "sigDigest": "7683a43d4420440eb0be36a3d5f92a0ec722de3746980df1e3d7fe441ad2ddf7",
+      "prevHash": "24fa52040ae0b83544ebe95b89c68f6c1e44fb1d322ecf12e2868e5b525da94e",
+      "entryHash": "47affb3a4ec211ceae2ee217747d3e75523aae6da0e7de9b2fa0751f97be23ed",
+      "state": "queued",
+      "receipt_url": "https://lefttosolve.com/r/15130"
+    },
+    {
+      "seq": 15131,
+      "receivedAt": "2026-12-04T01:38:40.834Z",
+      "handle": "ZJU-LAPUTA",
+      "path": "reductions/TwinPrimes.twin_primes.R2.H2.R2.lean",
+      "gitBlob": "27bd1af5c5851d6f24f52053331226e1a229b54c",
+      "sha256": "56d84e708917e3def83ae9f4bac61d9b14f22974a4c5019c6515402ed1d77090",
+      "submission": "a853f92d84239c68ff58a8ac",
+      "sigDigest": "7683a43d4420440eb0be36a3d5f92a0ec722de3746980df1e3d7fe441ad2ddf7",
+      "prevHash": "47affb3a4ec211ceae2ee217747d3e75523aae6da0e7de9b2fa0751f97be23ed",
+      "entryHash": "9079559e140e46e339b6e870fcbcba24f66640ee9b0e85bd41848d33e683a592",
+      "state": "queued",
+      "receipt_url": "https://lefttosolve.com/r/15131"
+    }
+  ]
+}
